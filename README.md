@@ -1,2 +1,39 @@
-# SoftwareEngineering
-Software Engineering Module
+# Software Engineering
+The purpose of this module was to generate a python code which will string multiple activity rows together into a single row showing the shifts start and end time. 
+
+## Version 1.0
+This version served as proof of concept.
+
+## Version 1.1
+Added Comments and notes to the existing code explaining what each line does. 
+
+## Version 1.2
+Split the code from one solid block into seperate sections
+
+## Version 1.3
+Added row counts, column errors and altered the code to drop rows for offline activities like Annual Leave, Sickness, and other absences
+We only wanted activates where the agent was working.
+
+
+## Version 1.4
+Rewrote the code at the end to create more accurate results. We also dropped any rows that were less than 30 minutes to avoid any stand alone breaks.
+If someone had annual leave it would still show their 30 minute lunch break but we cant drop lunches like we did in version 1.3 as it would create gaps in the shifts.
+Dropping them after the data has been joined prevents errors.
+
+
+## Version 1.5
+Added Import OS and Import System to the beginning of the code. Created an IF statement where if the CSV was not generated on the day the code is running it will fail.
+Separated the Headers Creating code into the next block.
+
+
+
+## Version 1.6
+Reordered code to drop activates before it started linking the rows together. Added additional error checks such as null counts and describe commands.
+
+
+
+## Version 1.7  - Final Version.
+This is the completed version of the code adding in unit test cases and final comments.
+The IF statement that tested if the source data was created on the current date was replaced with assert unit testing.
+Another unit test was added to make sure the rows before were higher than the rows after the activities were dropped. 
+A third unit test was added to make sure the dataset contained data before it gave the final results.
