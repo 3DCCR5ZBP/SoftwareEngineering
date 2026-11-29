@@ -40,9 +40,9 @@ Reordered code to drop activates before it started linking the rows together. Ad
 [Download V1.6](ipynb_files/SeatingTransformation-V1.6.ipynb)
 
 
-## Version 1.7  - Final Version.
+## Version 1.7 - Final Version.
 This is the completed version of the code adding in unit test cases and final comments.
 The IF statement that tested if the source data was created on the current date was replaced with assert unit testing.
 Another unit test was added to make sure the rows before were higher than the rows after the activities were dropped. 
 A third unit test was added to make sure the dataset contained data before it gave the final results.
-[Download V1.70](ipynb_files/SeatingTransformation-V1.7.ipynb)
+[Download V1.70 - Final Version](ipynb_files/SeatingTransformation-V1.7.ipynb)
