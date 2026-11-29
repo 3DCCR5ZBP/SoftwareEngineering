@@ -8,7 +8,7 @@ This version served as proof of concept.
 Added Comments and notes to the existing code explaining what each line does. 
 
 ## Version 1.2
-Split the code from one solid block into seperate sections
+The code was split from one solid block into separate sections making it easier to manager and change the order.
 
 ## Version 1.3
 Added row counts, column errors and altered the code to drop rows for offline activities like Annual Leave, Sickness, and other absences
